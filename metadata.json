@@ -1,0 +1,6 @@
+{
+  "name": "TASTORA",
+  "description": "Discover. Cook. Enjoy. A luxury editorial food discovery platform featuring curated Indian and international recipes, a weekly meal planner, and TASTY AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
